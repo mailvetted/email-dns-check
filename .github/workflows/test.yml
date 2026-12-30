@@ -1,0 +1,24 @@
+name: Tests
+on:
+  push:
+  pull_request:
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm test
+  # Runs the action itself against real domains.
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./
+        id: check
+        with:
+          domains: github.com, example.com
+          fail-on: never
+      - run: test -f "${{ steps.check.outputs.report }}"

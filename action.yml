@@ -1,0 +1,50 @@
+name: "Email DNS Check: SPF, DKIM, DMARC"
+description: "Checks SPF (10-lookup limit), DKIM, DMARC, MX, MTA-STS and blocklists for your domains; opens an issue when something breaks."
+author: "Mailvetted"
+branding:
+  icon: "mail"
+  color: "blue"
+inputs:
+  domains:
+    description: "Domains to check, separated by commas, spaces or new lines (max 50)."
+    required: true
+  dkim-selectors:
+    description: "Your DKIM selectors (e.g. google, selector1). Empty = try selectors of common email services."
+    required: false
+    default: ""
+  fail-on:
+    description: "Fail the job on: error (default), warning or never."
+    required: false
+    default: "error"
+  blocklists:
+    description: "Check the domain and your sending IPs on blocklists (true/false)."
+    required: false
+    default: "true"
+  create-issue:
+    description: "Open an issue when problems appear, update it when they change, close it when they're fixed. Needs permissions: issues: write."
+    required: false
+    default: "false"
+  issue-on:
+    description: "What opens the issue: error or warning. Defaults to fail-on."
+    required: false
+    default: ""
+  github-token:
+    description: "Token for the issue. Defaults to the workflow token."
+    required: false
+    default: "${{ github.token }}"
+  dns-server:
+    description: "DNS server IP to use instead of the runner's (some blocklists refuse public resolvers)."
+    required: false
+    default: ""
+outputs:
+  errors:
+    description: "Number of errors."
+  warnings:
+    description: "Number of warnings."
+  report:
+    description: "Path to the JSON report."
+  issue:
+    description: "Number of the tracking issue, if any."
+runs:
+  using: "node24"
+  main: "src/index.js"

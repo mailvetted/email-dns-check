@@ -1,0 +1,320 @@
+{
+  "source": "https://mailvetted.com/open-data (CC BY 4.0)",
+  "updated": "2026-12-30",
+  "spf_includes": {
+    "_spf.google.com": {
+      "name": "Google Workspace",
+      "spf_url": "https://mailvetted.com/spf-records/google-workspace",
+      "dkim_url": "https://mailvetted.com/dkim-setup/google-workspace"
+    },
+    "spf.protection.outlook.com": {
+      "name": "Microsoft 365",
+      "spf_url": "https://mailvetted.com/spf-records/microsoft-365"
+    },
+    "zohomail.com": {
+      "name": "Zoho Mail",
+      "spf_url": "https://mailvetted.com/spf-records/zoho-mail",
+      "dkim_url": "https://mailvetted.com/dkim-setup/zoho-mail"
+    },
+    "_spf.yandex.net": {
+      "name": "Yandex 360",
+      "spf_url": "https://mailvetted.com/spf-records/yandex-360",
+      "dkim_url": "https://mailvetted.com/dkim-setup/yandex-360"
+    },
+    "spf.messagingengine.com": {
+      "name": "Fastmail",
+      "spf_url": "https://mailvetted.com/spf-records/fastmail",
+      "dkim_url": "https://mailvetted.com/dkim-setup/fastmail"
+    },
+    "_spf.protonmail.ch": {
+      "name": "Proton Mail",
+      "spf_url": "https://mailvetted.com/spf-records/proton-mail",
+      "dkim_url": "https://mailvetted.com/dkim-setup/proton-mail"
+    },
+    "icloud.com": {
+      "name": "iCloud+ Mail",
+      "spf_url": "https://mailvetted.com/spf-records/icloud-mail"
+    },
+    "emailsrvr.com": {
+      "name": "Rackspace Email",
+      "spf_url": "https://mailvetted.com/spf-records/rackspace-email"
+    },
+    "spf.titan.email": {
+      "name": "Titan Email",
+      "spf_url": "https://mailvetted.com/spf-records/titan-email",
+      "dkim_url": "https://mailvetted.com/dkim-setup/titan-email"
+    },
+    "servers.mcsv.net": {
+      "name": "Mailchimp",
+      "spf_url": "https://mailvetted.com/spf-records/mailchimp",
+      "dkim_url": "https://mailvetted.com/dkim-setup/mailchimp"
+    },
+    "spf.mandrillapp.com": {
+      "name": "Mailchimp Transactional (Mandrill)",
+      "spf_url": "https://mailvetted.com/spf-records/mandrill"
+    },
+    "spf.brevo.com": {
+      "name": "Brevo (Sendinblue)",
+      "spf_url": "https://mailvetted.com/spf-records/brevo",
+      "dkim_url": "https://mailvetted.com/dkim-setup/brevo"
+    },
+    "spf.constantcontact.com": {
+      "name": "Constant Contact",
+      "spf_url": "https://mailvetted.com/spf-records/constant-contact",
+      "dkim_url": "https://mailvetted.com/dkim-setup/constant-contact"
+    },
+    "_spf.createsend.com": {
+      "name": "Campaign Monitor",
+      "spf_url": "https://mailvetted.com/spf-records/campaign-monitor",
+      "dkim_url": "https://mailvetted.com/dkim-setup/campaign-monitor"
+    },
+    "_spf.getresponse.com": {
+      "name": "GetResponse",
+      "spf_url": "https://mailvetted.com/spf-records/getresponse",
+      "dkim_url": "https://mailvetted.com/dkim-setup/getresponse"
+    },
+    "_spf.mlsend.com": {
+      "name": "MailerLite",
+      "spf_url": "https://mailvetted.com/spf-records/mailerlite",
+      "dkim_url": "https://mailvetted.com/dkim-setup/mailerlite"
+    },
+    "emsd1.com": {
+      "name": "ActiveCampaign",
+      "spf_url": "https://mailvetted.com/spf-records/activecampaign",
+      "dkim_url": "https://mailvetted.com/dkim-setup/activecampaign"
+    },
+    "send.aweber.com": {
+      "name": "AWeber",
+      "spf_url": "https://mailvetted.com/spf-records/aweber"
+    },
+    "mxsmtp.sendpulse.com": {
+      "name": "SendPulse",
+      "spf_url": "https://mailvetted.com/spf-records/sendpulse"
+    },
+    "spfa.mailendo.com": {
+      "name": "Moosend",
+      "spf_url": "https://mailvetted.com/spf-records/moosend"
+    },
+    "zcsend.net": {
+      "name": "Zoho Campaigns",
+      "spf_url": "https://mailvetted.com/spf-records/zoho-campaigns",
+      "dkim_url": "https://mailvetted.com/dkim-setup/zoho-campaigns"
+    },
+    "mktomail.com": {
+      "name": "Adobe Marketo Engage",
+      "spf_url": "https://mailvetted.com/spf-records/marketo"
+    },
+    "aspmx.pardot.com": {
+      "name": "Salesforce Account Engagement (Pardot)",
+      "spf_url": "https://mailvetted.com/spf-records/pardot"
+    },
+    "bmsend.com": {
+      "name": "Benchmark Email",
+      "spf_url": "https://mailvetted.com/spf-records/benchmark-email"
+    },
+    "sendgrid.net": {
+      "name": "SendGrid",
+      "spf_url": "https://mailvetted.com/spf-records/sendgrid"
+    },
+    "amazonses.com": {
+      "name": "Amazon SES",
+      "spf_url": "https://mailvetted.com/spf-records/amazon-ses",
+      "dkim_url": "https://mailvetted.com/dkim-setup/amazon-ses"
+    },
+    "mailgun.org": {
+      "name": "Mailgun",
+      "spf_url": "https://mailvetted.com/spf-records/mailgun",
+      "dkim_url": "https://mailvetted.com/dkim-setup/mailgun"
+    },
+    "spf.mtasv.net": {
+      "name": "Postmark",
+      "spf_url": "https://mailvetted.com/spf-records/postmark",
+      "dkim_url": "https://mailvetted.com/dkim-setup/postmark"
+    },
+    "spf.mailjet.com": {
+      "name": "Mailjet",
+      "spf_url": "https://mailvetted.com/spf-records/mailjet"
+    },
+    "sparkpostmail.com": {
+      "name": "SparkPost",
+      "spf_url": "https://mailvetted.com/spf-records/sparkpost",
+      "dkim_url": "https://mailvetted.com/dkim-setup/sparkpost"
+    },
+    "_spf.elasticemail.com": {
+      "name": "Elastic Email",
+      "spf_url": "https://mailvetted.com/spf-records/elastic-email"
+    },
+    "spf.smtp2go.com": {
+      "name": "SMTP2GO",
+      "spf_url": "https://mailvetted.com/spf-records/smtp2go"
+    },
+    "_spf.mailersend.net": {
+      "name": "MailerSend",
+      "spf_url": "https://mailvetted.com/spf-records/mailersend",
+      "dkim_url": "https://mailvetted.com/dkim-setup/mailersend"
+    },
+    "_spf.smtp.mailtrap.live": {
+      "name": "Mailtrap",
+      "spf_url": "https://mailvetted.com/spf-records/mailtrap"
+    },
+    "email-od.com": {
+      "name": "SocketLabs",
+      "spf_url": "https://mailvetted.com/spf-records/socketlabs"
+    },
+    "_spf.salesforce.com": {
+      "name": "Salesforce",
+      "spf_url": "https://mailvetted.com/spf-records/salesforce",
+      "dkim_url": "https://mailvetted.com/dkim-setup/salesforce"
+    },
+    "mail.zendesk.com": {
+      "name": "Zendesk",
+      "spf_url": "https://mailvetted.com/spf-records/zendesk",
+      "dkim_url": "https://mailvetted.com/dkim-setup/zendesk"
+    },
+    "email.freshdesk.com": {
+      "name": "Freshdesk",
+      "spf_url": "https://mailvetted.com/spf-records/freshdesk",
+      "dkim_url": "https://mailvetted.com/dkim-setup/freshdesk"
+    },
+    "helpscoutemail.com": {
+      "name": "Help Scout",
+      "spf_url": "https://mailvetted.com/spf-records/help-scout"
+    },
+    "_spf.pipedrive.com": {
+      "name": "Pipedrive",
+      "spf_url": "https://mailvetted.com/spf-records/pipedrive"
+    },
+    "_spf.odoo.com": {
+      "name": "Odoo",
+      "spf_url": "https://mailvetted.com/spf-records/odoo"
+    },
+    "infusionmail.com": {
+      "name": "Keap (Infusionsoft)",
+      "spf_url": "https://mailvetted.com/spf-records/keap"
+    },
+    "_spf.atlassian.net": {
+      "name": "Atlassian (Jira, Confluence)",
+      "spf_url": "https://mailvetted.com/spf-records/atlassian"
+    },
+    "secureserver.net": {
+      "name": "GoDaddy (Workspace / Microsoft 365)",
+      "spf_url": "https://mailvetted.com/spf-records/godaddy"
+    },
+    "_spf-eu.ionos.com": {
+      "name": "IONOS",
+      "spf_url": "https://mailvetted.com/spf-records/ionos"
+    },
+    "mx.ovh.com": {
+      "name": "OVHcloud",
+      "spf_url": "https://mailvetted.com/spf-records/ovhcloud"
+    },
+    "_spf.mail.hostinger.com": {
+      "name": "Hostinger",
+      "spf_url": "https://mailvetted.com/spf-records/hostinger"
+    },
+    "spf.privateemail.com": {
+      "name": "Namecheap Private Email",
+      "spf_url": "https://mailvetted.com/spf-records/namecheap-private-email"
+    },
+    "_spf.mx.cloudflare.net": {
+      "name": "Cloudflare Email Routing",
+      "spf_url": "https://mailvetted.com/spf-records/cloudflare-email-routing"
+    },
+    "spf.improvmx.com": {
+      "name": "ImprovMX",
+      "spf_url": "https://mailvetted.com/spf-records/improvmx"
+    },
+    "_netblocks.mimecast.com": {
+      "name": "Mimecast",
+      "spf_url": "https://mailvetted.com/spf-records/mimecast"
+    },
+    "spf.ess.barracudanetworks.com": {
+      "name": "Barracuda Email Protection",
+      "spf_url": "https://mailvetted.com/spf-records/barracuda"
+    },
+    "_spfcls.natrohost.com": {
+      "name": "Natro",
+      "spf_url": "https://mailvetted.com/spf-records/natro"
+    },
+    "relay.guzelhosting.com": {
+      "name": "Güzel Hosting",
+      "spf_url": "https://mailvetted.com/spf-records/guzel-hosting"
+    },
+    "_spf.turhost.com": {
+      "name": "Turhost",
+      "spf_url": "https://mailvetted.com/spf-records/turhost"
+    },
+    "_spf.uzmanposta.com": {
+      "name": "Uzman Posta",
+      "spf_url": "https://mailvetted.com/spf-records/uzman-posta"
+    },
+    "spf.ihs.com.tr": {
+      "name": "İHS Telekom",
+      "spf_url": "https://mailvetted.com/spf-records/ihs"
+    },
+    "_spf.turkticaret.net": {
+      "name": "Türkticaret.net",
+      "spf_url": "https://mailvetted.com/spf-records/turkticaret"
+    },
+    "_spf.alastyr.com": {
+      "name": "Alastyr",
+      "spf_url": "https://mailvetted.com/spf-records/alastyr"
+    },
+    "_spf.hosting.com.tr": {
+      "name": "Hosting.com.tr (Promail)",
+      "spf_url": "https://mailvetted.com/spf-records/hosting-com-tr"
+    },
+    "spf.doruk.net.tr": {
+      "name": "Doruknet",
+      "spf_url": "https://mailvetted.com/spf-records/doruknet"
+    },
+    "_spf.protection.veridyen.com": {
+      "name": "Veridyen",
+      "spf_url": "https://mailvetted.com/spf-records/veridyen"
+    },
+    "spf.protection.markum.net": {
+      "name": "Markum",
+      "spf_url": "https://mailvetted.com/spf-records/markum"
+    },
+    "spf.yoncu.com": {
+      "name": "Yöncü",
+      "spf_url": "https://mailvetted.com/spf-records/yoncu"
+    },
+    "_spf.netinternetgw.com": {
+      "name": "Netinternet",
+      "spf_url": "https://mailvetted.com/spf-records/netinternet"
+    }
+  },
+  "dkim_selectors": [
+    "acdkim1",
+    "acdkim2",
+    "brevo1",
+    "brevo2",
+    "cm",
+    "ctct1",
+    "ctct2",
+    "fm1",
+    "fm2",
+    "fm3",
+    "google",
+    "k2",
+    "k3",
+    "litesrv",
+    "m1",
+    "mail",
+    "mlsend",
+    "mlsend2",
+    "protonmail",
+    "protonmail2",
+    "protonmail3",
+    "s1",
+    "s2",
+    "selector1",
+    "selector2",
+    "sig1",
+    "titan1",
+    "zendesk1",
+    "zendesk2",
+    "zoho"
+  ]
+}

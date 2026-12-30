@@ -1,0 +1,24 @@
+# Weekly refresh of data/services.json (service names and DKIM selectors) from Mailvetted's open data.
+name: Update service data
+on:
+  schedule:
+    - cron: "41 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node scripts/update-services.mjs || echo "::warning::Open data not reachable; keeping the current file."
+      - run: npm test
+      - run: |
+          git diff --quiet && { echo "No changes"; exit 0; }
+          git config user.name "mailvetted-bot"
+          git config user.email "bot@mailvetted.com"
+          git commit -am "Update service data"
+          git push
