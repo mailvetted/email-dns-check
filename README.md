@@ -88,11 +88,12 @@ finding and the raw records), for example to post to Slack:
         run: echo "Email DNS has ${{ steps.dns.outputs.errors }} errors"
 ```
 
-## About blocklists on GitHub runners
+## About blocklists
 
-Spamhaus refuses queries that come through large public DNS resolvers, which is what GitHub-hosted runners
-use. The action detects this and lists those lists as "not checked" instead of reporting a false "clean". On a
-self-hosted runner, or with `dns-server` pointing to your own resolver, they are checked too.
+Each blocklist is first asked for its own test entry. If it doesn't answer (some lists refuse queries from large
+public DNS resolvers), the action reports it as "not checked" instead of a false "clean". On GitHub-hosted
+runners all six lists answered in our tests; if one doesn't on your runner, set `dns-server` to a resolver of
+your own.
 
 ## Checking the inbox side too
 
